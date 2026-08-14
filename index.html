@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Paradisemerchh — Modern Clothing </title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        🚚 GRATIS ONGKIR untuk semua pesanan di atas 400.000!
+    </div>
+
+
+    <!-- NAVBAR -->
+    <header class="NAVBAR">
+
+        <div class="logo">
+            <img src="images/Logo.png.jpeg" alt="Paradise"
+        </div>
+
+        <nav>
+            <a href="#home" class="active">Beranda</a>
+            <a href="#shop">Shop</a>
+            <a href="#kategori">Kategori</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+
+        <div class="nav-icons">
+            <button onclick="searchProduct()">⌕</button>
+            <button>♙</button>
+
+            <button onclick="openCart()" class="cart-button">
+                🛒
+                <span id="cart-count">0</span>
+            </button>
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="badge">
+                NEW COLLECTION
+            </span>
+
+            <h1>
+                STYLE THAT
+                <span>DEFINES YOU</span>
+            </h1>
+
+            <p>
+                Temukan koleksi pakaian terbaru dengan desain
+                modern, nyaman dipakai, dan siap menemani
+                setiap momenmu.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#shop" class="btn primary">
+                    SHOP NOW →
+                </a>
+
+                <a href="#shop" class="btn secondary">
+                    LIHAT KOLEKSI
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="Hero-Image">
+
+            <img
+                src="images/Model_Png.png" alt="Model_Png"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+    <section class="features">
+
+        <div class="feature">
+            <div class="feature-icon">🚚</div>
+            <div>
+                <h3>Gratis Ongkir</h3>
+                <p>Pesanan di atas Rp500.000</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">✓</div>
+            <div>
+                <h3>100% Original</h3>
+                <p>Kualitas terbaik</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">↻</div>
+            <div>
+                <h3>Easy Return</h3>
+                <p>Pengembalian mudah</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">◉</div>
+            <div>
+                <h3>24/7 Support</h3>
+                <p>Siap membantu kamu</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- SHOP -->
+    <section class="shop" id="shop">
+
+        <div class="section-header">
+
+            <div>
+                <span>BEST SELLER</span>
+                <h2>Produk Terlaris</h2>
+            </div>
+
+            <button>
+                LIHAT SEMUA →
+            </button>
+
+        </div>
+
+
+        <div class="products">
+
+
+            <!-- PRODUCT 1 -->
+            <div class="Calle Zip V3">
+
+                <div class="product-image">
+
+                    <span class="new-label">
+                        NEW
+                    </span>
+
+                    <button class="wishlist">
+                        ♡
+                    </button>
+
+                    <img
+                        src="images/Calle Zip V3 Black.jpeg" alt="Calle Zip V3 Black"
+                        alt="Calle Zip V3 Black"
+                    >
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Calle Zip V3 Black</h3>
+
+                    <p class="price">
+                        Rp430.000
+                    </p>
+
+                    <div class="rating">
+                        ★★★★★ <span>(120)</span>
+                    </div>
+
+                    <button
+                        class="buy-button"
+                        onclick="addToCart('Calle Zip V3 Black',430000)"
+                    >
+                        + Tambah Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+            <div class="Knit Dust La Stella">
+
+                <div class="product-image">
+
+                    <button class="wishlist">
+                        ♡
+                    </button>
+
+                    <img
+                        src="images/Knit Dust La Stella.jpeg" alt="Knit Dust La Stella">
+                        alt="Knit Dust La Stella"
+                    >
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Knit Dust La Stella</h3>
+
+                    <p class="price">
+                        Rp320.000
+                    </p>
+
+                    <div class="rating">
+                        ★★★★★ <span>(98)</span>
+                    </div>
+
+                    <button
+                        class="buy-button"
+                        onclick="addToCart('Knit Dust La Stella', 320000)"
+                    >
+                        + Tambah Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+            <div class="Wagon Polo Predace">
+
+                <div class="product-image">
+
+                    <button class="wishlist">
+                        ♡
+                    </button>
+
+                    <img
+                        src="images/Wagon Polo Preface.jpeg" alt="Wagon Polo Preface">
+                        alt="Wagon Polo Predace"
+                    >
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Wagon Polo Predace</h3>
+
+                    <p class="price">
+                        Rp400.000
+                    </p>
+
+                    <div class="rating">
+                        ★★★★★ <span>(86)</span>
+                    </div>
+
+                    <button
+                        class="buy-button"
+                        onclick="addToCart('Wagon Polo Predace', 400000)"
+                    >
+                        + Tambah Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+            <div class="Zipper Banerry Cuma">
+
+                <div class="product-image">
+
+                    <button class="wishlist">
+                        ♡
+                    </button>
+
+                    <img
+                        src="images/Zipper Banerry Cuma.jpeg" alt="Zipper Banerry Cuma">
+                        alt="Zipper Banerry Cuma"
+                    >
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Zipper Banerry Cuma</h3>
+
+                    <p class="price">
+                        Rp470.000
+                    </p>
+
+                    <div class="rating">
+                        ★★★★★ <span>(75)</span>
+                    </div>
+
+                    <button
+                        class="buy-button"
+                        onclick="addToCart('Zipper Banerry Cuma', 470000)"
+                    >
+                        + Tambah Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <div>
+            <span>ABOUT Paradisemerchh</span>
+
+            <h2>
+                Bukan cuma pakaian.
+                <br>
+                Ini adalah gaya kamu.
+            </h2>
+
+            <p>
+                Paradisemerchh hadir untuk kamu yang ingin tampil
+                percaya diri dengan gaya modern, simpel,
+                dan tetap nyaman.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2>Let's Connect</h2>
+
+        <p>
+            Punya pertanyaan mengenai produk?
+            Hubungi kami.
+        </p>
+
+        <button onclick="contactUs()">
+            HUBUNGI KAMI
+        </button>
+        <link href="https://wa.me/6282399127204?text=Halo%20saya%20ingin%20pesan%20...."
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="logo">
+            Paradisemerchh
+        </div>
+
+        <p>
+            © 2026 Paradisemerchh. WorldWide Shopping.
+        </p>
+
+    </footer>
+
+
+    <!-- CART -->
+    <div id="cart" class="cart">
+
+        <div class="cart-header">
+
+            <h2>Keranjang</h2>
+
+            <button onclick="closeCart()">
+                ✕
+            </button>
+
+        </div>
+
+        <div id="cart-items">
+            <p>Keranjang masih kosong.</p>
+        </div>
+
+        <div class="cart-footer">
+
+            <h3>
+                Total:
+                <span id="cart-total">
+                    Rp0
+                </span>
+            </h3>
+
+            <button onclick="checkout()">
+                CHECKOUT
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
